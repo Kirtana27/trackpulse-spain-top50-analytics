@@ -1,0 +1,8 @@
+[theme]
+base="dark"
+primaryColor="#FF7849"
+backgroundColor="#101018"
+secondaryBackgroundColor="#201C2B"
+textColor="#F5F5FA"
+[runner]
+magicEnabled=false
